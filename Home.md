@@ -27,19 +27,3 @@ BF4 game servers support a protocol called **RCON** (Remote Console), which enab
 ### Advanced Logic/Customization
 
 **Advanced server administration** and **custom capabilities** are implemented through the Procon application and its plugins. Procon and its plugins read data from the server (e.g., player, loadout, event information) and apply custom logic to determine when and what server commands to issue. This means while many features are possible (like enforcing bans or chat monitoring), all custom functionalities rely on the fundamental building blocks of game server commands, configuration, and RCON. Naturally, total capability is limited without the ability to directly update the game server itself.
-
-### Server commands
-There are built in server commands to trigger actions. Ex. change map, move a player, etc
-
-### Remote control
-BF4 game servers support a protocol called RCON(Remote CONsole) which allows sending/receiving data and commands from the game server.
-Various applications using this protocol are opensource and publicly available.
-The most popular/commonly used one is a desktop app for Windows called Procon. 
-
-### Advanced logic/customization
-
-Advanced server admin/custom capability are implemented as part of the Procon application and various plugins that run on top of it.
-Procon and its plugins will read data from the server such as player/loadout/event information. 
-It will apply custom logic to decide when/what kind of server commands to issue.
-This means that while many things are possible such as enforcing bans/chat monitoring etc. 
-All custom features rely on the building blocks of the game server commands/configuration/RCON and naturally total capability will be limited without ability to update the game server itself. 
